@@ -8,9 +8,9 @@
 
 ## About me · Sobre mim
 
-Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend e inteligência artificial por meio de projetos reais, com foco em aprender, testar e melhorar continuamente.
+Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend e inteligência artificial por meio de projetos reais, com foco em aprender, testar e melhorar continuamente. Também estou explorando QA (Quality Assurance) e testes de software.
 
-*Systems Development student exploring backend development and artificial intelligence through practical projects.*
+*Systems Development student exploring backend development and artificial intelligence through practical projects. Currently exploring QA and software testing.*
 
 ## Tech stack · Tecnologias
 
@@ -40,9 +40,9 @@ Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend e inte
 
 [Contribuições e histórico de atividade](https://github.com/lucasdavii#js-contribution-activity)
 
-<img src="assets/contribution-snake.svg" alt="Cobrinha animada sobre o calendário de contribuições" width="100%">
+<img src="assets/contribution-constellation.svg" alt="Constelação violeta animada com as contribuições reais" width="100%">
 
-<sub>Calendário atualizado diariamente via GitHub Actions.</sub>
+<sub>Cada estrela representa um dia de contribuição. Constelação atualizada diariamente via GitHub Actions.</sub>
 
 </div>
 
