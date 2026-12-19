@@ -1,55 +1,19 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Lucas Davi — Backend, inteligência artificial e QA" width="100%">
 
-<img src="assets/banner.svg" alt="Lucas Davi — Building today. Evolving tomorrow." width="100%">
+Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me interessar por QA e testes de software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-lucasdavii-8B5CF6?style=flat-square&logo=github&labelColor=161B22)](https://github.com/lucasdavii)
+### Tecnologias
 
-</div>
+Python · Flask · Java · JavaScript · HTML · CSS · PostgreSQL · Supabase · Git
 
-## About me · Sobre mim
+### Alguns projetos
 
-Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend e inteligência artificial por meio de projetos reais, com foco em aprender, testar e melhorar continuamente. Também estou explorando QA (Quality Assurance) e testes de software.
+- [**ARC (Pathora)**](https://github.com/lucasdavii/pathora) — análise de risco climático para prevenção da dengue. Bronze na OBT 2026.
+- [**FlowRoom**](https://github.com/lucasdavii/Flow) — plataforma educacional do HACKTUDO 2026. [Demo](https://flowroom-7vml.onrender.com)
+- [**STARK LAB**](https://github.com/lucasdavii/STARK-LAB) — assistente de voz integrado ao ESP32.
+- [**DS Kombat**](https://github.com/lucasdavii/ds-kombat) — jogo de luta 2D para navegador. [Jogar](https://lucasdavii.github.io/ds-kombat/)
+- [**Cypher AI**](https://github.com/lucasdavii/Cypher-IA) — integração de IA com Ollama, Gemini e Groq.
+- [**Python Exercícios**](https://github.com/lucasdavii/python-exercicios) — exercícios e estudos de Python.
 
-*Systems Development student exploring backend development and artificial intelligence through practical projects. Currently exploring QA and software testing.*
+<img src="assets/terminal.svg" alt="Terminal animado com nome, interesses e projetos" width="100%">
 
-## Tech stack · Tecnologias
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-8B5CF6?style=flat-square&labelColor=161B22) ![Flask](https://img.shields.io/badge/Flask-8B5CF6?style=flat-square&labelColor=161B22) ![Java](https://img.shields.io/badge/Java-8B5CF6?style=flat-square&labelColor=161B22) ![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&labelColor=161B22) ![HTML5](https://img.shields.io/badge/HTML5-8B5CF6?style=flat-square&labelColor=161B22) ![CSS3](https://img.shields.io/badge/CSS3-8B5CF6?style=flat-square&labelColor=161B22) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square&labelColor=161B22) ![Supabase](https://img.shields.io/badge/Supabase-8B5CF6?style=flat-square&labelColor=161B22) ![Arduino](https://img.shields.io/badge/Arduino-8B5CF6?style=flat-square&labelColor=161B22) ![ESP32](https://img.shields.io/badge/ESP32-8B5CF6?style=flat-square&labelColor=161B22) ![Git](https://img.shields.io/badge/Git-8B5CF6?style=flat-square&labelColor=161B22)
-
-</div>
-
-## Featured projects · Projetos em destaque
-
-| Projeto | O que desenvolvemos |
-| --- | --- |
-| [**ARC — Pathora**](https://github.com/lucasdavii/pathora) 🥉 | Protótipo de análise de risco climático para orientar a prevenção da dengue. Bronze na OBT 2026, conforme documentação do projeto. |
-| [**FlowRoom**](https://github.com/lucasdavii/Flow) | MVP educacional do HACKTUDO 2026, com Flask e Supabase. [Demonstração](https://flowroom-7vml.onrender.com). |
-| [**STARK LAB**](https://github.com/lucasdavii/STARK-LAB) | Assistente de voz em português, automação de maquete e integração ESP32. |
-| [**DS KOMBAT**](https://github.com/lucasdavii/ds-kombat) | Protótipo de luta 2D feito em JavaScript Canvas. [Jogar](https://lucasdavii.github.io/ds-kombat/). |
-| [**Cypher AI**](https://github.com/lucasdavii/Cypher-IA) | Assistente modular com integração Ollama, Gemini e Groq. |
-| [**Python Exercises**](https://github.com/lucasdavii/python-exercicios) | Registro de aprendizagem em lógica e programação, com 53 scripts. |
-
-## GitHub activity · Atividade
-
-<div align="center">
-
-![GitHub public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flucasdavii&query=%24.public_repos&label=Public%20repositories&color=8B5CF6&style=flat-square&labelColor=161B22)
-![GitHub followers](https://img.shields.io/github/followers/lucasdavii?style=flat-square&color=8B5CF6&labelColor=161B22&logo=github)
-
-[Contribuições e histórico de atividade](https://github.com/lucasdavii#js-contribution-activity)
-
-<img src="assets/contribution-constellation.svg" alt="Constelação violeta animada com as contribuições reais" width="100%">
-
-<sub>Cada estrela representa um dia de contribuição. Constelação atualizada diariamente via GitHub Actions.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-*Always learning. Always building.*
-
-</div>
