@@ -8,9 +8,9 @@
 
 ## About me · Sobre mim
 
-Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend, inteligência artificial e automação por meio de projetos reais, com foco em aprender, testar e melhorar continuamente.
+Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend e inteligência artificial por meio de projetos reais, com foco em aprender, testar e melhorar continuamente.
 
-*Systems Development student exploring backend development, artificial intelligence and automation through practical projects.*
+*Systems Development student exploring backend development and artificial intelligence through practical projects.*
 
 ## Tech stack · Tecnologias
 
