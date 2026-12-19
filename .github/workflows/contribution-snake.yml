@@ -1,4 +1,4 @@
-name: Refresh contribution snake
+name: Refresh contribution constellation
 on:
   workflow_dispatch:
   schedule:
@@ -50,33 +50,45 @@ jobs:
               raise RuntimeError('Could not retrieve contribution calendar.')
           calendar = result['data']['user']['contributionsCollection']['contributionCalendar']
           weeks = calendar['weeks']
-          colors = ['#242033', '#4c386e', '#7650af', '#a78bfa', '#ddd6fe']
-          width = max(820, 44 + len(weeks) * 15)
-          parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="170" viewBox="0 0 {width} 170">',
-                   f'<rect x="1" y="1" width="{width-2}" height="168" rx="14" fill="#0d1117" stroke="#3d2b59"/>',
-                   f'<text x="22" y="26" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="13">Contribution snake · {calendar["totalContributions"]} contributions</text>']
-          for i, week in enumerate(weeks):
-              for day in week['contributionDays']:
-                  count = day['contributionCount']
-                  level = 0 if count == 0 else 1 if count < 3 else 2 if count < 6 else 3 if count < 10 else 4
-                  x, y = 22+i*15, 42+day['weekday']*15
-                  label = escape(f'{day["date"]}: {count} contributions')
-                  parts.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{colors[level]}"><title>{label}</title></rect>')
-          # A continuous, reversible route across the contribution calendar.
-          coords = []
-          for row in range(7):
-              columns = range(len(weeks)) if row % 2 == 0 else range(len(weeks)-1, -1, -1)
-              coords.extend((28+i*15, 48+row*15) for i in columns)
-          path = 'M' + ' L'.join(f'{x},{y}' for x,y in coords + coords[-2::-1])
-          duration = 38
-          for seg in reversed(range(6)):
-              fill = '#e9d5ff' if seg == 0 else '#a78bfa'
-              opacity = max(.25, 1-seg*.12)
-              parts.append(f'<circle r="{5.5 if seg == 0 else 4.7}" fill="{fill}" opacity="{opacity}"><animateMotion path="{path}" dur="{duration}s" begin="{-seg*.10}s" repeatCount="indefinite"/></circle>')
+          days = [(i, d) for i,w in enumerate(weeks) for d in w['contributionDays']]
+          active = [(i,d) for i,d in days if d['contributionCount'] > 0]
+          width = 960
+          def pos(i,d):
+              return 47+i*16, 82+d['weekday']*19
+          parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="252" viewBox="0 0 {width} 252">',
+                   f'<title>Contribution constellation: {calendar["totalContributions"]} contributions across {len(active)} active days</title>',
+                   '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#211533"/></linearGradient><radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".85"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>',
+                   '<rect x="1" y="1" width="958" height="250" rx="16" fill="url(#bg)" stroke="#3d2b59"/>',
+                   '<text x="28" y="29" font-family="Arial,sans-serif" font-size="14" fill="#e9d5ff" font-weight="700" letter-spacing="2">CONSTELLATION OF CODE</text>',
+                   '<text x="28" y="49" font-family="Arial,sans-serif" font-size="12" fill="#aeb6c9">Every star is a day of real activity.</text>',
+                   f'<text x="932" y="29" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#c4b5fd">{calendar["totalContributions"]} contributions</text>',
+                   f'<text x="932" y="49" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#aeb6c9">{len(active)} active days · last year</text>']
+          for i,d in days:
+              x,y = pos(i,d)
+              label = escape(f'{d["date"]}: {d["contributionCount"]}')
+              parts.append(f'<circle cx="{x}" cy="{y}" r="1.1" fill="#77628f" opacity=".23"><title>{label}</title></circle>')
+          for j in range(1,len(active)):
+              i,a = active[j-1]
+              k,b = active[j]
+              if k-i <= 4:
+                  x,y=pos(i,a)
+                  u,v=pos(k,b)
+                  parts.append(f'<path d="M{x} {y}L{u} {v}" stroke="#a78bfa" stroke-width="1" opacity=".45" fill="none"><animate attributeName="opacity" values=".25;.7;.25" dur="{4+j%3}s" repeatCount="indefinite" begin="{j*.15:.2f}s"/></path>')
+          for j,(i,d) in enumerate(active):
+              x,y=pos(i,d)
+              r=min(7,2.5+d['contributionCount']**.5*.65)
+              label=escape(f'{d["date"]}: {d["contributionCount"]} contributions')
+              parts.append(f'<g><title>{label}</title><circle cx="{x}" cy="{y}" r="{r*2.3:.2f}" fill="url(#halo)" opacity=".5"><animate attributeName="opacity" values=".2;.85;.2" dur="{3+j%4}s" repeatCount="indefinite" begin="{j*.19:.2f}s"/></circle><circle cx="{x}" cy="{y}" r="{r:.2f}" fill="#c4b5fd"/><circle cx="{x}" cy="{y}" r="{max(1.5,r*.45):.2f}" fill="#f5f3ff"/></g>')
+          months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+          for i,d in days:
+              if d['weekday']==0 and int(d['date'][-2:])<=7:
+                  x,y=pos(i,d)
+                  month=months[int(d['date'][5:7])-1]
+                  parts.append(f'<text x="{x}" y="226" fill="#9ca3af" font-size="10" font-family="Arial,sans-serif">{month}</text>')
           parts.append('</svg>')
           svg = ''.join(parts).encode()
-          url = 'https://api.github.com/repos/' + repo + '/contents/assets/contribution-snake.svg'
-          payload = {'message': 'chore: refresh contribution snake', 'content': base64.b64encode(svg).decode(), 'branch': 'main'}
+          url = 'https://api.github.com/repos/' + repo + '/contents/assets/contribution-constellation.svg'
+          payload = {'message': 'chore: refresh contribution constellation', 'content': base64.b64encode(svg).decode(), 'branch': 'main'}
           try:
               old = request(url)
               if base64.b64decode(old['content']) == svg:
