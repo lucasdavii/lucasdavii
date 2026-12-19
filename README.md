@@ -40,6 +40,10 @@ Estudante de Desenvolvimento de Sistemas. Exploro desenvolvimento backend, intel
 
 [Contribuições e histórico de atividade](https://github.com/lucasdavii#js-contribution-activity)
 
+<img src="assets/contribution-snake.svg" alt="Cobrinha animada sobre o calendário de contribuições" width="100%">
+
+<sub>Calendário atualizado diariamente via GitHub Actions.</sub>
+
 </div>
 
 ---
