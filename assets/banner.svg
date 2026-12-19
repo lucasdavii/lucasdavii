@@ -6,4 +6,4 @@
 <text x="500" y="130" font-family="Arial,sans-serif" font-size="57" font-weight="700" fill="#f5f3ff" text-anchor="middle">Lucas Davi</text>
 <text x="500" y="167" font-family="Arial,sans-serif" font-size="20" fill="#c4b5fd" text-anchor="middle">Building today. Evolving tomorrow.</text>
 <path d="M330 191H670" stroke="#6247a0" stroke-width="1.6"/><circle cx="500" cy="191" r="3.5" fill="#a78bfa"><animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/></circle>
-<text x="500" y="228" font-family="Arial,sans-serif" font-size="15" fill="#aeb6c9" text-anchor="middle" letter-spacing="1.2">BACKEND  ·  ARTIFICIAL INTELLIGENCE  ·  IoT</text></svg>
+<text x="500" y="228" font-family="Arial,sans-serif" font-size="15" fill="#aeb6c9" text-anchor="middle" letter-spacing="1.2">BACKEND  ·  ARTIFICIAL INTELLIGENCE  ·  SOFTWARE DEVELOPMENT</text></svg>
