@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#211533"/></linearGradient><radialGradient id="r"><stop stop-color="#8b5cf6" stop-opacity=".32"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a78bfa" stroke-opacity=".07"/></pattern></defs>
+<rect x="1" y="1" width="998" height="268" rx="20" fill="url(#g)" stroke="#3d2b59"/><rect x="1" y="1" width="998" height="268" rx="20" fill="url(#p)"/><ellipse cx="800" cy="110" rx="400" ry="250" fill="url(#r)"/>
+<g stroke="#8b5cf6" fill="none" stroke-opacity=".34"><path d="M30 43H160L187 70H240 M28 224H110L140 194H195 M970 45H900L860 85H805 M970 224H884L850 189H805"/><circle cx="240" cy="70" r="3"/><circle cx="805" cy="85" r="3"/><circle cx="195" cy="194" r="3"/><circle cx="805" cy="189" r="3"/></g>
+<text x="500" y="67" font-family="Arial,sans-serif" font-size="13" fill="#c4b5fd" text-anchor="middle" letter-spacing="5">D E V E L O P E R</text>
+<text x="500" y="130" font-family="Arial,sans-serif" font-size="57" font-weight="700" fill="#f5f3ff" text-anchor="middle">Lucas Davi</text>
+<text x="500" y="167" font-family="Arial,sans-serif" font-size="20" fill="#c4b5fd" text-anchor="middle">Building today. Evolving tomorrow.</text>
+<path d="M330 191H670" stroke="#6247a0" stroke-width="1.6"/><circle cx="500" cy="191" r="3.5" fill="#a78bfa"><animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/></circle>
+<text x="500" y="228" font-family="Arial,sans-serif" font-size="15" fill="#aeb6c9" text-anchor="middle" letter-spacing="1.2">BACKEND  ·  ARTIFICIAL INTELLIGENCE  ·  IoT</text></svg>
