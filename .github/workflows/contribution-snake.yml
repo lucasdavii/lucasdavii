@@ -1,8 +1,6 @@
-name: Refresh contribution constellation
+name: Contribution constellation (manual)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 5 * * *'
 
 permissions:
   contents: write
