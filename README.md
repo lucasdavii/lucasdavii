@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner-lucas-davi-4k.jpg" alt="Lucas Davi — Desenvolvimento de Sistemas · Backend · AI · QA" width="100%">
+</p>
+
 <h1 align="center">Lucas Davi</h1>
 
 <p align="center"><code>&lt;/&gt;</code> &nbsp; Backend · Inteligência Artificial · QA</p>
