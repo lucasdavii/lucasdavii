@@ -32,18 +32,19 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
     <td width="50%" align="center">
       <a href="https://github.com/lucasdavii/pathora"><strong>ARC (Pathora)</strong></a><br>
       Análise de risco climático para prevenção da dengue.<br>
-      <sub>Bronze na OBT 2026</sub>
+      <sub>Bronze na OBT 2026 · <a href="https://github.com/lucasdavii/pathora/tree/main/tests">Testes</a></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/lucasdavii/Flow"><strong>FlowRoom</strong></a><br>
       Plataforma educacional do HACKTUDO 2026.<br>
-      <sub><a href="https://flowroom-7vml.onrender.com">Ver demo</a></sub>
+      <sub><a href="https://flowroom-7vml.onrender.com">Ver demo</a> · <a href="https://github.com/lucasdavii/Flow/tree/main/tests">Testes</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/lucasdavii/STARK-LAB"><strong>STARK LAB</strong></a><br>
-      Assistente de voz integrado ao ESP32.
+      Assistente de voz integrado ao ESP32.<br>
+      <sub><a href="https://github.com/lucasdavii/STARK-LAB/tree/main/tests">Testes</a></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/lucasdavii/ds-kombat"><strong>DS Kombat</strong></a><br>
@@ -65,5 +66,5 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 </div>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminal Python com meus interesses e cursor animado" width="100%">
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/contribution-scan.svg" alt="Calendário de contribuições públicas em 20 de dezembro de 2026" width="100%"></a>
 </p>
