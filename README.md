@@ -11,17 +11,17 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 <h2 align="center">Tecnologias · Tech Stack</h2>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-1B4675?style=for-the-badge" height="34">
-  <img alt="Java" src="https://img.shields.io/badge/Java-1B4675?style=for-the-badge" height="34">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1B4675?style=for-the-badge" height="34">
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-1B4675?style=for-the-badge" height="34">
-  <img alt="Git" src="https://img.shields.io/badge/Git-1B4675?style=for-the-badge" height="34">
+  <img alt="Python" src="https://img.shields.io/badge/Python-1B4675?style=for-the-badge&logo=python&logoColor=white" height="34">
+  <img alt="Java" src="https://img.shields.io/badge/Java-1B4675?style=for-the-badge&logo=openjdk&logoColor=white" height="34">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1B4675?style=for-the-badge&logo=javascript&logoColor=white" height="34">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-1B4675?style=for-the-badge&logo=flask&logoColor=white" height="34">
+  <img alt="Git" src="https://img.shields.io/badge/Git-1B4675?style=for-the-badge&logo=git&logoColor=white" height="34">
 </p>
 <p align="center">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-1B4675?style=for-the-badge" height="34">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-1B4675?style=for-the-badge" height="34">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1B4675?style=for-the-badge" height="34">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1B4675?style=for-the-badge" height="34">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-1B4675?style=for-the-badge&logo=html5&logoColor=white" height="34">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-1B4675?style=for-the-badge&logo=css&logoColor=white" height="34">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1B4675?style=for-the-badge&logo=postgresql&logoColor=white" height="34">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1B4675?style=for-the-badge&logo=supabase&logoColor=white" height="34">
 </p>
 
 <h3 align="center">Projetos · Projects</h3>
