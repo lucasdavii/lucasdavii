@@ -6,22 +6,24 @@
 Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me interessar por QA e testes de software.
 </p>
 
-<h3 align="center">Tecnologias</h3>
+<p align="center"><em>Systems Development student exploring backend development and artificial intelligence through practical projects. Currently exploring QA and software testing.</em></p>
+
+<h3 align="center">Tecnologias · Tech stack</h3>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-090C12?style=flat-square">
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-090C12?style=flat-square">
-  <img alt="Java" src="https://img.shields.io/badge/Java-090C12?style=flat-square">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-090C12?style=flat-square">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-090C12?style=flat-square">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-090C12?style=flat-square">
+  <img alt="Python" src="https://img.shields.io/badge/Python-16365B?style=flat-square" height="27">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-16365B?style=flat-square" height="27">
+  <img alt="Java" src="https://img.shields.io/badge/Java-16365B?style=flat-square" height="27">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-16365B?style=flat-square" height="27">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-16365B?style=flat-square" height="27">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-16365B?style=flat-square" height="27">
   <br>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-15355B?style=flat-square">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-15355B?style=flat-square">
-  <img alt="Git" src="https://img.shields.io/badge/Git-15355B?style=flat-square">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-16365B?style=flat-square" height="27">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-16365B?style=flat-square" height="27">
+  <img alt="Git" src="https://img.shields.io/badge/Git-16365B?style=flat-square" height="27">
 </p>
 
-<h3 align="center">Projetos</h3>
+<h3 align="center">Projetos · Projects</h3>
 
 <div align="center">
 <table>
@@ -62,5 +64,5 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 </div>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminal animado com nome, interesses e projetos" width="100%">
+  <img src="assets/terminal.svg" alt="Terminal Python com meus interesses e cursor animado" width="100%">
 </p>
