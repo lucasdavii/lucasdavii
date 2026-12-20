@@ -9,16 +9,16 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 <h3 align="center">Tecnologias</h3>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-14243B?style=flat-square&logo=python&logoColor=white">
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-14243B?style=flat-square&logo=flask&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-14243B?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-14243B?style=flat-square&logo=javascript&logoColor=white">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-14243B?style=flat-square&logo=html5&logoColor=white">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-14243B?style=flat-square&logo=css&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-090C12?style=flat-square">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-090C12?style=flat-square">
+  <img alt="Java" src="https://img.shields.io/badge/Java-090C12?style=flat-square">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-090C12?style=flat-square">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-090C12?style=flat-square">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-090C12?style=flat-square">
   <br>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-14243B?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-14243B?style=flat-square&logo=supabase&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-14243B?style=flat-square&logo=git&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-15355B?style=flat-square">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-15355B?style=flat-square">
+  <img alt="Git" src="https://img.shields.io/badge/Git-15355B?style=flat-square">
 </p>
 
 <h3 align="center">Projetos</h3>
