@@ -17,7 +17,7 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 <h2 align="center"><img src="assets/profile-blue/tech.svg" width="100%" alt="Tecnologias · Tech Stack"></h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,flask,git,html,css,postgres,supabase&amp;theme=dark&amp;perline=9" alt="Python, Java, JavaScript, Flask, Git, HTML, CSS, PostgreSQL e Supabase">
+  <img src="assets/profile-blue/stack.svg" width="100%" alt="Python, Java, JavaScript, Flask, Git, HTML, CSS, PostgreSQL e Supabase">
 </p>
 
 <h2 align="center"><img src="assets/profile-blue/projects.svg" width="100%" alt="Projetos · Projects"></h2>
