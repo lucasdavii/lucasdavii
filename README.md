@@ -67,5 +67,9 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 ## `Atividade · Activity`
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-editorial/activity.svg" alt="Calendário de contribuições públicas em 20 de dezembro de 2026" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-motion/activity-skyline.svg" alt="Gráfico isométrico de contribuições públicas em 20 de dezembro de 2026" width="100%"></a>
+</p>
+
+<p align="center">
+  <img src="assets/profile-motion/lc-signature.svg" width="100%" alt="Monograma LC animado">
 </p>
