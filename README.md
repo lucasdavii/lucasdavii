@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-lucas-davi-4k.jpg" alt="Lucas Davi — Desenvolvimento de Sistemas · Backend · AI · QA" width="100%">
+  <img src="assets/banner-lc-coding-engineering.png" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
 </p>
 
 <h1 align="center">Olá!</h1>
