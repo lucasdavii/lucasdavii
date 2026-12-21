@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-lc-arquitetonico.jpg" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
+  <img src="assets/banner-lc-d1.jpg" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
 </p>
 
 <h1 align="center">Olá!</h1>
@@ -71,5 +71,5 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 </p>
 
 <p align="center">
-  <img src="assets/profile-motion/lc-signature.svg" width="100%" alt="Monograma LC animado">
+  <img src="assets/profile-motion/lc-signature-d1.svg" width="100%" alt="Monograma LC animado">
 </p>
