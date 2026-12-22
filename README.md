@@ -5,10 +5,10 @@
 <h1 align="center">Olá!</h1>
 
 <p align="center">
-Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me interessar por QA e testes de software.
+Estudante de Desenvolvimento de Sistemas, com interesse em backend, IA e qualidade de software. Desenvolvo projetos práticos e estou aprofundando meus conhecimentos em testes e automação.
 </p>
 
-<p align="center"><em>Systems Development student exploring backend development and artificial intelligence through practical projects. Currently exploring QA and software testing.</em></p>
+<p align="center"><em>Technical Systems Development student interested in backend, AI and software quality. I work on practical projects and am learning software testing and automation.</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-davi-ara%C3%BAjo-593401409/"><img src="https://img.shields.io/badge/LinkedIn-Lucas_Davi_Ara%C3%BAjo-173650?style=flat-square&amp;logo=linkedin&amp;logoColor=91c9f0&amp;labelColor=0d1b2a" alt="LinkedIn — Lucas Davi Araújo"></a>
@@ -58,11 +58,13 @@ Estudo Desenvolvimento de Sistemas. Gosto de backend e IA, e comecei a me intere
 - **Medalha de bronze — Olimpíada Brasileira de Tecnologia (OBT 2026)** · [ARC / Pathora](https://github.com/lucasdavii/pathora), projeto em equipe.
 - **HACKTUDO 2026** · [FlowRoom](https://github.com/lucasdavii/Flow), projeto educacional desenvolvido em equipe, com contribuição no backend.
 
-## `Estudando atualmente · Learning`
+## `Formação e estudos · Education & Learning`
 
+- **Formação:** curso técnico em Desenvolvimento de Sistemas.
 - **Backend:** APIs REST e bancos de dados.
 - **IA:** integração de modelos em aplicações práticas.
-- **QA:** testes de software e qualidade de sistemas.
+- **QA:** testes de software e automação de testes.
+- **Objetivo profissional:** desenvolver experiência prática em QA e automação.
 
 ## `Atividade · Activity`
 
