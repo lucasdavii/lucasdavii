@@ -11,7 +11,7 @@
 <p align="center"><em>I'm a technical Systems Development student building projects with APIs, databases and artificial intelligence. I'm currently focusing on software testing and QA automation while continuing to build my backend skills.</em></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucas-davi-ara%C3%BAjo-593401409/">LinkedIn</a> · <a href="https://github.com/lucasdavii?tab=repositories">Repositórios</a>
+  <a href="https://www.linkedin.com/in/lucas-davi-ara%C3%BAjo-593401409/"><img src="assets/profile-lc-editorial/linkedin.svg" alt="LinkedIn — Lucas Davi Araújo" width="170"></a>
 </p>
 
 ## Tecnologias · Tech Stack
@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-midnight-v3/activity.svg" alt="Gráfico isométrico de contribuições públicas em 20 de dezembro de 2026" width="85%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-trace.svg" alt="Evolução acumulada de contribuições públicas em 2026: 158 contribuições, 17 dias ativos; dados até 20 de dezembro" width="100%"></a>
 </p>
 
 <p align="center">
