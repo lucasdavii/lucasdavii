@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-lc-d1.jpg" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
+  <img src="assets/banner-lc-midnight.jpg" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
 </p>
 
 <h1 align="center">Olá!</h1>
