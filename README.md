@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-trace.svg" alt="Evolução acumulada de contribuições públicas em 2026: 158 contribuições, 17 dias ativos; dados até 20 de dezembro" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-mosaic.gif" alt="Mosaico animado de contribuições públicas em 2026: 158 peças agrupadas por mês, 17 dias ativos; dados até 20 de dezembro" width="100%"></a>
 </p>
 
 <p align="center">
