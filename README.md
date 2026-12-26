@@ -17,7 +17,7 @@
 ## Tecnologias · Tech Stack
 
 <p align="center">
-  <img src="assets/profile-lc-midnight-pixel/stack-midnight-normal.svg" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
+  <img src="assets/profile-lc-midnight-pixel/stack-midnight-transparent.png" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
 </p>
 
 ## Projetos em destaque · Selected work
@@ -55,7 +55,12 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity">Ver atividade no GitHub · View contribution activity</a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="49%" alt="GitHub Stats — public repository statistics" src="https://github-readme-stats.vercel.app/api?username=lucasdavii&amp;show_icons=true&amp;theme=github_dark&amp;title_color=8bb8e8&amp;icon_color=7da9d7&amp;border_color=26374b&amp;card_width=430"></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="49%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasdavii&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;title_color=8bb8e8&amp;border_color=26374b&amp;card_width=430"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="75%" src="https://streak-stats.demolab.com/?user=lucasdavii&amp;theme=github-dark-blue&amp;background=0d1117&amp;border=26374b&amp;ring=7da9d7&amp;fire=8bb8e8&amp;currStreakLabel=8bb8e8" alt="GitHub contribution streak"></a>
 </p>
 
 <p align="center">
