@@ -17,7 +17,7 @@
 ## Tecnologias · Tech Stack
 
 <p align="center">
-  <img src="assets/profile-lc-editorial/stack.svg" width="95%" alt="Python, Java, JavaScript, Flask, Git, HTML, CSS, PostgreSQL e Supabase">
+  <img src="assets/profile-lc-midnight-pixel/stack-midnight-pixel.svg" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
 </p>
 
 ## Projetos em destaque · Selected work
