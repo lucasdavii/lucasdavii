@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-commits.gif" alt="Histórico animado de 23 commits recentes em cinco repositórios públicos, com 18 ligações de ancestralidade verificadas em 26 de dezembro de 2026" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-serpent.svg" alt="Serpente animada percorrendo o calendário público de 158 contribuições em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
 </p>
 
 <p align="center">
