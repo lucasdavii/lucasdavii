@@ -17,7 +17,7 @@
 ## Tecnologias · Tech Stack
 
 <p align="center">
-  <img src="assets/profile-lc-midnight-pixel/stack-midnight-pixel.svg" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
+  <img src="assets/profile-lc-midnight-pixel/stack-midnight-normal.svg" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
 </p>
 
 ## Projetos em destaque · Selected work
@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-midnight-pixel/midnight-activity-city.svg" alt="Cidade isométrica animada baseada nas contribuições diárias: 158 contribuições públicas em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity">Ver atividade no GitHub · View contribution activity</a>
 </p>
 
 <p align="center">
