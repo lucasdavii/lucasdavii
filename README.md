@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-midnight-pixel/midnight-activity-v2.svg" alt="Calendário de contribuições animado: 158 contribuições públicas em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-midnight-pixel/midnight-activity-city.svg" alt="Cidade isométrica animada baseada nas contribuições diárias: 158 contribuições públicas em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
 </p>
 
 <p align="center">
