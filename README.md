@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-lc-midnight.jpg" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
+  <img src="assets/profile-lc-midnight-pixel/midnight-landscape.gif" alt="Lucas Davi — Coding &amp; Engineering" width="100%">
 </p>
 
 <h2 align="center">Sobre mim · About me</h2>
@@ -55,7 +55,7 @@ Plataforma educacional colaborativa desenvolvida para o HACKTUDO 2026. Projeto e
 ## Atividade · Activity
 
 <p align="center">
-  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-editorial/activity-serpent-v3.svg" alt="Serpente animada percorrendo o calendário público de 158 contribuições em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
+  <a href="https://github.com/lucasdavii#js-contribution-activity"><img src="assets/profile-lc-midnight-pixel/midnight-activity.gif" alt="Gráfico mensal animado: 158 contribuições públicas em 17 dias ativos, com dados até 20 de dezembro de 2026" width="100%"></a>
 </p>
 
 <p align="center">
