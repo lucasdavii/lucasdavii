@@ -17,15 +17,11 @@
 ## Tecnologias · Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack-devicon/python.svg" width="28" height="28" alt="" />&nbsp;Python &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/java.svg" width="28" height="28" alt="" />&nbsp;Java &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/javascript.svg" width="28" height="28" alt="" />&nbsp;JavaScript &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/html5.svg" width="28" height="28" alt="" />&nbsp;HTML5 &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/css3.svg" width="28" height="28" alt="" />&nbsp;CSS3
+  <img src="assets/tech-stack-devicon/python.svg" width="44" height="44" alt="Python" title="Python" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/java.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/html5.svg" width="44" height="44" alt="HTML5" title="HTML5" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/css3.svg" width="44" height="44" alt="CSS3" title="CSS3" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/flask.svg" width="44" height="44" alt="Flask" title="Flask" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/pytest.svg" width="44" height="44" alt="Pytest" title="Pytest" />
 </p>
 
 <p align="center">
-  <img src="assets/tech-stack-devicon/flask.svg" width="28" height="28" alt="" />&nbsp;Flask &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/pytest.svg" width="28" height="28" alt="" />&nbsp;Pytest &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/postgresql.svg" width="28" height="28" alt="" />&nbsp;PostgreSQL &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/mysql.svg" width="28" height="28" alt="" />&nbsp;MySQL &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/supabase.svg" width="28" height="28" alt="" />&nbsp;Supabase
-</p>
-
-<p align="center">
-  <img src="assets/tech-stack-devicon/git.svg" width="28" height="28" alt="" />&nbsp;Git &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/github.svg" width="28" height="28" alt="" />&nbsp;GitHub &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/linux.svg" width="28" height="28" alt="" />&nbsp;Linux
+  <img src="assets/tech-stack-devicon/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/supabase.svg" width="44" height="44" alt="Supabase" title="Supabase" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/git.svg" width="44" height="44" alt="Git" title="Git" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/github.svg" width="44" height="44" alt="GitHub" title="GitHub" /> &nbsp;&nbsp; <img src="assets/tech-stack-devicon/linux.svg" width="44" height="44" alt="Linux" title="Linux" />
 </p>
 
 ## Projetos em destaque · Selected work
