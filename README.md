@@ -17,7 +17,15 @@
 ## Tecnologias · Tech Stack
 
 <p align="center">
-  <img src="assets/profile-lc-midnight-pixel/stack-midnight-transparent.png" width="95%" alt="Python, Java, JavaScript, HTML5, CSS3, Flask, Pytest, PostgreSQL, MySQL, Supabase, Git, GitHub e Linux">
+  <img src="assets/tech-stack-devicon/python.svg" width="28" height="28" alt="" />&nbsp;Python &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/java.svg" width="28" height="28" alt="" />&nbsp;Java &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/javascript.svg" width="28" height="28" alt="" />&nbsp;JavaScript &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/html5.svg" width="28" height="28" alt="" />&nbsp;HTML5 &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/css3.svg" width="28" height="28" alt="" />&nbsp;CSS3
+</p>
+
+<p align="center">
+  <img src="assets/tech-stack-devicon/flask.svg" width="28" height="28" alt="" />&nbsp;Flask &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/pytest.svg" width="28" height="28" alt="" />&nbsp;Pytest &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/postgresql.svg" width="28" height="28" alt="" />&nbsp;PostgreSQL &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/mysql.svg" width="28" height="28" alt="" />&nbsp;MySQL &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/supabase.svg" width="28" height="28" alt="" />&nbsp;Supabase
+</p>
+
+<p align="center">
+  <img src="assets/tech-stack-devicon/git.svg" width="28" height="28" alt="" />&nbsp;Git &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/github.svg" width="28" height="28" alt="" />&nbsp;GitHub &nbsp;&nbsp;&nbsp; <img src="assets/tech-stack-devicon/linux.svg" width="28" height="28" alt="" />&nbsp;Linux
 </p>
 
 ## Projetos em destaque · Selected work
