@@ -26,6 +26,12 @@
 
 ## Projetos em destaque · Selected work
 
+### [TrialChimp](https://github.com/lucasdavii/TrialChimp)
+
+Ferramenta de QA e automação para análise de APIs HTTP, com descoberta de endpoints via OpenAPI e execução de uma API de demonstração em ambiente Docker controlado. A pré-release experimental v0.1.0 foi validada com 125 testes automatizados do próprio projeto, incluindo testes de ponta a ponta com Docker.
+
+`Python` · `FastAPI` · `HTTPX` · `Docker` · `Pytest` · `OpenAPI` &nbsp; | &nbsp; [Código](https://github.com/lucasdavii/TrialChimp) · [Release v0.1.0](https://github.com/lucasdavii/TrialChimp/releases/tag/v0.1.0) · [Testes](https://github.com/lucasdavii/TrialChimp/tree/main/tests)
+
 ### [ARC (Pathora)](https://github.com/lucasdavii/pathora)
 
 Análise de dados climáticos para identificar condições ambientais favoráveis à dengue e apoiar ações de prevenção. Desenvolvido em equipe.
